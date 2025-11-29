@@ -111,24 +111,4 @@ Running the analysis generates:
 
 These findings are consistent with known mechanisms of endometriosis, including hormonal dysregulation, inflammation, immune signaling, and altered cellular remodeling.
 
----
-
-## References
-
-Edgar, R., Domrachev, M., & Lash, A. E. (2002). Gene Expression Omnibus: NCBI gene expression and hybridization array data repository. *Nucleic Acids Research.*
-
-Giudice, L. C. (2010). Endometriosis. *The New England Journal of Medicine.*
-
-Additional gene annotations obtained from:
-
-- NCBI Gene Database — https://www.ncbi.nlm.nih.gov/gene/
-- UniProt — https://www.uniprot.org/
-- Ensembl Biomart — https://www.ensembl.org/biomart/
-
----
-
-## License
-
-This project is released under the MIT License.
-
 
