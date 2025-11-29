@@ -1,0 +1,18 @@
+name: endometriosis-ml
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - numpy
+  - pandas
+  - scikit-learn
+  - matplotlib
+  - seaborn
+  - scipy
+  - tqdm
+  - shap
+  - jupyter
+  - pip
+  - pip:
+      - notebook
