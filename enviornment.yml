@@ -1,18 +1,11 @@
 name: endometriosis-ml
-channels:
-  - conda-forge
-  - defaults
+
 dependencies:
   - python=3.10
-  - numpy
-  - pandas
-  - scikit-learn
-  - matplotlib
-  - seaborn
-  - scipy
-  - tqdm
-  - shap
-  - jupyter
   - pip
   - pip:
-      - notebook
+      - pandas==2.2.2
+      - numpy==1.26.4
+      - matplotlib==3.9.0
+      - scikit-learn==1.5.0
+      - shap==0.44.1
