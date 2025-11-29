@@ -98,7 +98,7 @@ Running the analysis generates:
 - ROC curves (test ROC-AUC ≈ 0.98 for best model)
 - Volcano plot of ranked features
 - SHAP interpretability plots
-- Final file: `GSE51981_annotated_biomarkers.csv`
+- Top biomarkers csv: `GSE51981_annotated_biomarkers.csv`
 
 ---
 
